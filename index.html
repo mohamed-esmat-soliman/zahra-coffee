@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zahra — coffee, toast and a quiet corner in Cairo</title>
+<meta name="description" content="Zahra is a small coffee shop in Cairo: single-origin espresso, filter brews, sourdough toast and a quiet courtyard. (A fictional shop, built as a learning project.)">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 11h16v7a8 8 0 0 1-16 0z' fill='%233a2418'/%3E%3Cpath d='M23 12h3a4 4 0 0 1 0 8h-3' fill='none' stroke='%233a2418' stroke-width='2'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('has-js');</script>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="shell header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M7 11h15v7.5a7.5 7.5 0 0 1-15 0Z" fill="currentColor" fill-opacity=".14"/>
+          <path d="M22 12.5h2.5a3.8 3.8 0 0 1 0 7.6H22"/>
+          <path d="M10 4.5c0 1.5 1.5 1.5 1.5 3M15 3.5c0 1.5 1.5 1.5 1.5 3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Zahra</span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle-label">Menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#gallery">Room</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Zamalek, Cairo · since 2019</p>
+        <h1>Coffee, toast, and a corner that stays quiet.</h1>
+        <p class="hero-lede">We roast a little, brew slowly and keep the music low. Twelve seats inside, eight in the courtyard, and a filter coffee that changes every fortnight.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#menu">See the menu</a>
+          <a class="btn btn-line" href="#visit">Find us</a>
+        </div>
+        <p class="hero-note"><span class="dot" aria-hidden="true"></span>Open today until 9pm</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 460" class="hero-svg">
+          <defs>
+            <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f6ece0"/>
+              <stop offset="100%" stop-color="#e3cfb8"/>
+            </linearGradient>
+            <linearGradient id="brewGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7a4a2b"/>
+              <stop offset="100%" stop-color="#3a2418"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="168" fill="#efe0cd"/>
+          <circle cx="200" cy="200" r="168" fill="none" stroke="#d9c3a8" stroke-width="1.5"/>
+          <ellipse cx="200" cy="352" rx="96" ry="14" fill="#d9c3a8" opacity=".7"/>
+          <path d="M124 168h150v56a75 75 0 0 1-150 0Z" fill="url(#cupGrad)" stroke="#3a2418" stroke-width="3"/>
+          <path d="M274 182h16a26 26 0 0 1 0 52h-16" fill="none" stroke="#3a2418" stroke-width="3"/>
+          <path d="M138 168h122v14H138Z" fill="url(#brewGrad)"/>
+          <path d="M138 182h122" stroke="#3a2418" stroke-width="2" opacity=".25"/>
+          <path d="M170 128c0-14 12-14 12-26M200 124c0-16 12-16 12-30M230 128c0-14 12-14 12-26" fill="none" stroke="#b98d63" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
+          <circle cx="318" cy="96" r="6" fill="#d4502e" opacity=".8"/>
+          <circle cx="88" cy="128" r="4" fill="#3a2418" opacity=".35"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="What we do">
+    <div class="shell strip-grid">
+      <div class="strip-item">
+        <p class="strip-kicker">Roast</p>
+        <p class="strip-text">Single origin, roasted in Cairo every Tuesday.</p>
+      </div>
+      <div class="strip-item">
+        <p class="strip-kicker">Bake</p>
+        <p class="strip-text">Sourdough toasted to order, butter from the Delta.</p>
+      </div>
+      <div class="strip-item">
+        <p class="strip-kicker">Room</p>
+        <p class="strip-text">Twenty seats, no screens on the walls, no rush.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu section" id="menu" aria-labelledby="menu-title">
+    <div class="shell">
+      <header class="section-head">
+        <h2 id="menu-title">The menu</h2>
+        <p class="section-sub">Short on purpose. Everything on it is made here, from the syrups to the pickles.</p>
+      </header>
+
+      <div class="menu-columns">
+        <div class="menu-group">
+          <h3 class="menu-group-title">Espresso</h3>
+          <ul class="menu-list">
+            <li>
+              <span class="item-name">Espresso</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">45</span>
+              <span class="item-desc">A 25-second shot of this month's Ethiopian lot.</span>
+            </li>
+            <li>
+              <span class="item-name">Flat white</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">65</span>
+              <span class="item-desc">Double shot, whole milk, no foam on top.</span>
+            </li>
+            <li>
+              <span class="item-name">Cortado</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">55</span>
+              <span class="item-desc">Equal parts coffee and steamed milk.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <h3 class="menu-group-title">Filter</h3>
+          <ul class="menu-list">
+            <li>
+              <span class="item-name">V60</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">70</span>
+              <span class="item-desc">Brewed to order, ask what's on the grinder.</span>
+            </li>
+            <li>
+              <span class="item-name">Cold brew</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">65</span>
+              <span class="item-desc">Eighteen hours in the fridge, served over one cube.</span>
+            </li>
+            <li>
+              <span class="item-name">Cardamom filter</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">75</span>
+              <span class="item-desc">Ground with green cardamom, the house favourite.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <h3 class="menu-group-title">Kitchen</h3>
+          <ul class="menu-list">
+            <li>
+              <span class="item-name">Sourdough &amp; honey</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">85</span>
+              <span class="item-desc">Two thick slices, cultured butter, sidr honey.</span>
+            </li>
+            <li>
+              <span class="item-name">Ful on toast</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">95</span>
+              <span class="item-desc">Slow-cooked ful, olive oil, chilli, spring onion.</span>
+            </li>
+            <li>
+              <span class="item-name">Date cake</span>
+              <span class="item-dots" aria-hidden="true"></span>
+              <span class="item-price">80</span>
+              <span class="item-desc">Warm, with a spoon of labneh on the side.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="menu-foot">Prices in Egyptian pounds. Oat milk, plus fifteen.</p>
+    </div>
+  </section>
+
+  <section class="story section" id="story" aria-labelledby="story-title">
+    <div class="shell story-grid">
+      <div class="story-art" aria-hidden="true">
+        <svg viewBox="0 0 320 380" class="story-svg">
+          <rect x="0" y="0" width="320" height="380" rx="18" fill="#3a2418"/>
+          <circle cx="160" cy="140" r="86" fill="none" stroke="#b98d63" stroke-width="2" opacity=".7"/>
+          <path d="M96 140a64 64 0 0 1 128 0" fill="none" stroke="#f6ece0" stroke-width="3"/>
+          <path d="M96 140h128" stroke="#b98d63" stroke-width="3"/>
+          <path d="M112 168h96l-8 44h-80Z" fill="#b98d63" opacity=".9"/>
+          <path d="M120 236h80" stroke="#f6ece0" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <path d="M160 258v44M136 302h48" stroke="#b98d63" stroke-width="3" stroke-linecap="round"/>
+          <text x="160" y="352" text-anchor="middle" fill="#f6ece0" font-family="Georgia, serif" font-size="17" opacity=".85">Roasted Tuesday</text>
+        </svg>
+      </div>
+
+      <div class="story-copy">
+        <h2 id="story-title">A roastery that happens to serve coffee</h2>
+        <p>Zahra started as two friends splitting a 5kg sample roaster in a garage in Sayeda Zeinab. The garage is still there, mostly for green storage. The shop came later, when we ran out of counter space.</p>
+        <p>We buy small lots twice a year, roast them on Tuesdays and write the roast date on the bag. If the coffee is more than three weeks old it leaves the menu, which is why the filter changes more often than the espresso.</p>
+        <p class="story-sign">— Yasmine &amp; Omar</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+    <div class="shell">
+      <header class="section-head">
+        <h2 id="gallery-title">The room</h2>
+        <p class="section-sub">Twenty seats, a long table, a courtyard that catches the afternoon.</p>
+      </header>
+      <div class="gallery-grid">
+        <figure class="tile tile-tall tile-a">
+          <span class="tile-caption">The courtyard</span>
+        </figure>
+        <figure class="tile tile-b">
+          <span class="tile-caption">The bar</span>
+        </figure>
+        <figure class="tile tile-c">
+          <span class="tile-caption">The long table</span>
+        </figure>
+        <figure class="tile tile-tall tile-d">
+          <span class="tile-caption">Tuesday roast</span>
+        </figure>
+        <figure class="tile tile-e">
+          <span class="tile-caption">Filter of the week</span>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit section" id="visit" aria-labelledby="visit-title">
+    <div class="shell visit-grid">
+      <div class="visit-info">
+        <h2 id="visit-title">Visit</h2>
+        <p class="visit-address">14 Sharia Brazil, Zamalek<br>Cairo, Egypt</p>
+        <table class="hours">
+          <caption>Opening hours</caption>
+          <tbody>
+            <tr><th scope="row">Sunday – Thursday</th><td>8am – 9pm</td></tr>
+            <tr><th scope="row">Friday</th><td>9am – 10pm</td></tr>
+            <tr><th scope="row">Saturday</th><td>9am – 9pm</td></tr>
+          </tbody>
+        </table>
+        <p class="visit-meta">Cash and cards. Dogs welcome in the courtyard. No laptops on weekends, sorry.</p>
+      </div>
+
+      <form class="contact card" id="contact-form" novalidate>
+        <h3>Say hello</h3>
+        <p class="contact-sub">Wholesale, a cake order, or a note about the coffee. We answer within two days.</p>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+          <p class="field-error" id="name-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+          <p class="field-error" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" aria-describedby="message-error"></textarea>
+          <p class="field-error" id="message-error" role="alert"></p>
+        </div>
+
+        <button type="submit" class="btn btn-solid btn-block">Send the note</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div>
+      <p class="footer-brand">Zahra</p>
+      <p class="footer-small">Coffee &amp; toast, Zamalek, Cairo.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#menu">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#visit">Visit</a>
+      <a href="#top">Back to top</a>
+    </nav>
+    <p class="footer-note">Zahra is a fictional shop, invented for a learning build. The address, prices and people are made up.</p>
+  </div>
+</footer>
